@@ -3,7 +3,7 @@
 
 package:
   name: r-stochvol
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2dab8d7943208265127e73820a14e07fc41819b0b5a7c184fef876c33fea40e2
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
